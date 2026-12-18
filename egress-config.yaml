@@ -9,3 +9,6 @@ ws_url: ws://127.0.0.1:7880
 insecure: true
 
 enable_sync_engine: true
+
+logging:
+  level: debug
